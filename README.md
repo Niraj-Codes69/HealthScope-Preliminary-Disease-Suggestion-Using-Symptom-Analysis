@@ -1,0 +1,1 @@
+# HealthScope-Preliminary-Disease-Suggestion-Using-Symptom-Analysis
